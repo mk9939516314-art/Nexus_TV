@@ -1,5 +1,7 @@
 package com.nexustv.player.ui.components
 
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -455,7 +457,7 @@ fun ScreenTitleBar(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (onBack != null) {
-            CircleIconButton(androidx.compose.material.icons.Icons.AutoMirrored.Rounded.ArrowBack, "Back", onBack)
+            CircleIconButton(Icons.AutoMirrored.Rounded.ArrowBack, "Back", onBack)
             Spacer(Modifier.width(12.dp))
         }
         Column(Modifier.weight(1f).padding(start = if (onBack == null) 4.dp else 0.dp)) {
