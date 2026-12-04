@@ -78,6 +78,8 @@ class ChannelRepository(
     private val settings: SettingsRepository,
     private val appScope: CoroutineScope,
     private val now: () -> Long = System::currentTimeMillis,
+    /** When set, replaces the region filter: only entries this accepts are stored (TV line-up mode). */
+    private val entryFilter: ((M3uEntry) -> Boolean)? = null,
 ) {
     private val sourceDao = db.sourceDao()
     private val streamDao = db.streamDao()
@@ -176,7 +178,7 @@ class ChannelRepository(
                     finishedAt = now(),
                 )
                 _lastRefresh.value = summary
-                if (prefs.autoHealthCheck && outcomes.any { it is SourceOutcome.Updated }) {
+                if (entryFilter == null && prefs.autoHealthCheck && outcomes.any { it is SourceOutcome.Updated }) {
                     startHealthCheck(onlyUnchecked = true)
                 }
                 summary
@@ -200,7 +202,7 @@ class ChannelRepository(
             url = src.url,
             etag = if (useValidators) src.etag else null,
             lastModified = if (useValidators) src.lastModified else null,
-        ) { entry -> RegionFilter.accept(entry, scope, indiaOnly) }
+        ) { entry -> entryFilter?.let { f -> !MetadataExtractor.isYouTube(entry.url) && f(entry) } ?: RegionFilter.accept(entry, scope, indiaOnly) }
         val t = now()
         return when (result) {
             is FetchResult.NotModified -> {
@@ -481,6 +483,63 @@ class ChannelRepository(
         }
     }
 
+    /**
+     * Channel scan for the TV line-up: for every channel, streams are tried in order until one
+     * works, so a channel is confirmed with the fewest probes. Channels are checked in parallel.
+     */
+    suspend fun runLineupScan(channelKeys: List<String>, recheckWorking: Boolean = false): HealthSummary = healthMutex.withLock {
+        withContext(Dispatchers.IO) {
+            val total = channelKeys.size
+            var done = 0
+            var working = 0
+            var broken = 0
+            val lock = Mutex()
+            try {
+                _healthState.value = HealthCheckState.Running(0, total)
+                val known = healthDao.getAll().associateBy { it.url }
+                val sem = kotlinx.coroutines.sync.Semaphore(12)
+                kotlinx.coroutines.coroutineScope {
+                    channelKeys.map { key ->
+                        launch {
+                            sem.acquire()
+                            try {
+                                val streams = streamDao.getForChannel(key).distinctBy { it.url }
+                                var ok = false
+                                val results = ArrayList<StreamHealthEntity>()
+                                // A stream that played or passed recently counts without probing again.
+                                val fresh = streams.firstOrNull { s ->
+                                    val h = known[s.url]
+                                    !recheckWorking && h != null && h.status == StreamStatus.WORKING.name && now() - h.checkedAt < FRESH_MS
+                                }
+                                if (fresh != null) ok = true
+                                else for (s in streams) {
+                                    val r = checker.check(StreamProbe(s.url, s.referrer, s.userAgent))
+                                    results += StreamHealthEntity(s.url, r.status.name, now(), r.latencyMs, r.message, VIA_CHECK)
+                                    if (r.status == StreamStatus.WORKING) { ok = true; break }
+                                }
+                                if (results.isNotEmpty()) {
+                                    healthDao.upsertAll(results)
+                                    recomputeStatusesFor(results.map { it.url })
+                                }
+                                lock.withLock {
+                                    done++
+                                    if (ok) working++ else broken++
+                                    _healthState.value = HealthCheckState.Running(done, total)
+                                }
+                            } finally {
+                                sem.release()
+                            }
+                        }
+                    }
+                }
+                settings.setLastHealthCheck(now())
+                HealthSummary(done, working, broken, now()).also { _lastHealth.value = it }
+            } finally {
+                _healthState.value = HealthCheckState.Idle
+            }
+        }
+    }
+
     /** Records what actually happened when the player tried a stream — the most reliable signal there is. */
     suspend fun reportPlayback(url: String, success: Boolean, message: String) = withContext(Dispatchers.IO) {
         healthDao.upsertAll(
@@ -618,6 +677,7 @@ class ChannelRepository(
     )
 
     companion object {
+        const val FRESH_MS = 6L * 60 * 60 * 1000
         const val STATUS_OK = "OK"
         const val STATUS_NOT_MODIFIED = "NOT_MODIFIED"
         const val STATUS_ERROR = "ERROR"

@@ -11,6 +11,8 @@ import com.nexustv.player.data.parser.M3uParser
 import com.nexustv.player.data.repo.ChannelRepository
 import com.nexustv.player.data.settings.SettingsRepository
 import com.nexustv.player.work.RefreshScheduler
+import com.nexustv.player.lineup.LineupCatalog
+import com.nexustv.player.tv.TvPrefs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -51,7 +53,20 @@ class AppContainer(private val app: Application) {
     private val fetcher = PlaylistFetcher(okHttp, parser)
     private val healthChecker = StreamHealthChecker(okHttp)
 
-    val channelRepository = ChannelRepository(database, fetcher, healthChecker, settings, appScope)
+    /** Operator channel line-up (numbers, genres, languages), shipped with the app. */
+    val lineup: LineupCatalog by lazy {
+        val rows = LineupCatalog.parseCsv(app.assets.open("lineup.csv").bufferedReader().use { it.readText() })
+        val aliases = runCatching {
+            LineupCatalog.parseAliases(app.assets.open("lineup_aliases.json").bufferedReader().use { it.readText() })
+        }.getOrDefault(emptyMap())
+        LineupCatalog(rows, aliases)
+    }
+
+    val channelRepository = ChannelRepository(
+        database, fetcher, healthChecker, settings, appScope,
+        entryFilter = { entry -> lineup.match(entry.name, entry.tvgId) != null },
+    )
+    val tvPrefs = TvPrefs(app)
     val epgRepository = EpgRepository(database, okHttp, settings)
     val refreshScheduler = RefreshScheduler(app)
 
@@ -60,7 +75,6 @@ class AppContainer(private val app: Application) {
             channelRepository.ensureDefaultSources()
             val prefs = settings.settings.first()
             runCatching { refreshScheduler.apply(prefs.autoRefreshHours) }
-            channelRepository.refreshIfStale(maxAgeMs = TimeUnit.HOURS.toMillis(6))
         }
     }
 

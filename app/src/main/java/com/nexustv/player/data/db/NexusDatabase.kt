@@ -13,7 +13,7 @@ import androidx.room.RoomDatabase
         HistoryEntity::class,
         ProgrammeEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = false,
 )
 abstract class NexusDatabase : RoomDatabase() {

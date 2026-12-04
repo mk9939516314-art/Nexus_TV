@@ -64,7 +64,7 @@ object DefaultSources {
             url = IPTV_ORG_INDEX,
             description = "The full iptv-org index. Large download — turn on if you switch off the India-only filter.",
             scope = SourceScope.MIXED,
-            enabled = false,
+            enabled = true,
         ),
     )
 
