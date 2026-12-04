@@ -1,0 +1,671 @@
+lcn,name,quality,genre,language,fta
+115,Star Plus HD,HD,TV Shows,Hindi,Pay
+117,Star Plus,SD,TV Shows,Hindi,Pay
+121,Star Bharat HD,HD,TV Shows,Hindi,Pay
+122,Star Bharat,SD,TV Shows,Hindi,Pay
+128,Sony Entertainment Television HD,HD,TV Shows,Hindi,Pay
+130,Sony Entertainment Television,SD,TV Shows,Hindi,Pay
+132,Sony SAB HD,HD,TV Shows,Hindi,Pay
+134,Sony SAB,SD,TV Shows,Hindi,Pay
+137,&TV HD,HD,TV Shows,Hindi,Pay
+139,&TV,SD,TV Shows,Hindi,Pay
+141,Zee TV HD,HD,TV Shows,Hindi,Pay
+143,Zee TV,SD,TV Shows,Hindi,Pay
+147,Colors HD,HD,TV Shows,Hindi,Pay
+149,Colors,SD,TV Shows,Hindi,Pay
+155,Investigation Discovery HD,HD,TV Shows,Others,Pay
+156,Investigation Discovery,SD,TV Shows,Hindi,Pay
+171,Star Utsav,SD,TV Shows,Hindi,FTA
+172,Anmol TV,SD,TV Shows,Hindi,FTA
+173,Colors Rishtey,SD,TV Shows,Hindi,FTA
+174,Sony Pal,SD,TV Shows,Hindi,FTA
+177,Dangal,SD,TV Shows,Hindi,FTA
+178,Anjan TV,SD,TV Shows,Hindi,FTA
+181,Shemaroo TV,SD,TV Shows,Hindi,FTA
+182,EPIC Parivar,SD,TV Shows,Hindi,Pay
+183,Dangal 2,SD,TV Shows,Hindi,FTA
+184,Shemaroo UMANG,SD,TV Shows,Hindi,FTA
+185,EPIC Bharat,SD,TV Shows,Hindi,FTA
+187,Manoranjan Grand,SD,Movies,Hindi,FTA
+189,Sun Neo HD,HD,TV Shows,Hindi,FTA
+190,Sun Neo,SD,TV Shows,Hindi,FTA
+196,DD National HD,HD,TV Shows,Hindi,FTA
+197,DD National,SD,TV Shows,Hindi,FTA
+198,DD Kisan,SD,TV Shows,Hindi,FTA
+214,Colors Infinity HD,HD,TV Shows,English,Pay
+215,Colors Infinity,SD,TV Shows,English,Pay
+221,Disney International HD,HD,TV Shows,English,Pay
+308,Star Gold HD,HD,Movies,Hindi,Pay
+310,Star Gold,SD,Movies,Hindi,Pay
+312,Sony Max HD,HD,Movies,Hindi,Pay
+314,Sony Max,SD,Movies,Hindi,Pay
+316,Star Gold 2 HD,HD,Movies,Hindi,Pay
+317,Star Gold 2,SD,Movies,Hindi,Pay
+319,Zee Cinema HD,HD,Movies,Hindi,Pay
+321,Zee Cinema,SD,Movies,Hindi,Pay
+323,Colors Cineplex HD,HD,Movies,Hindi,Pay
+324,Colors Cineplex,SD,Movies,Hindi,Pay
+325,Star Gold Romance,SD,Movies,Hindi,Pay
+327,Zee Bollywood,SD,Movies,Hindi,Pay
+328,Zee Classic,SD,Movies,Hindi,Pay
+331,&pictures HD,HD,Movies,Hindi,Pay
+332,&pictures,SD,Movies,Hindi,Pay
+333,&Xplor HD,HD,Movies,Hindi,Pay
+345,Star Gold Thrills,SD,Movies,Hindi,Pay
+346,B4U Kadak,SD,Movies,Hindi,FTA
+349,Action Cinema,SD,Movies,Hindi,FTA
+351,Sony Wah,SD,Movies,Hindi,FTA
+352,B4U Movies,SD,Movies,Hindi,FTA
+355,Sony Max 2,SD,Movies,Hindi,Pay
+356,Star Gold Select HD,HD,Movies,Hindi,Pay
+357,Star Gold Select,SD,Movies,Hindi,Pay
+369,Star Utsav Movies,SD,Movies,Hindi,FTA
+371,Anmol Cinema,SD,Movies,Hindi,FTA
+372,Colors Cineplex Superhits,SD,Movies,Hindi,FTA
+373,Colors Cineplex Bollywood,SD,Movies,Hindi,FTA
+374,All Time Movies,SD,Movies,Hindi,FTA
+375,Goldmines,SD,Movies,Hindi,FTA
+376,Manoranjan TV,SD,Movies,Hindi,FTA
+377,Anmol Cinema 2,SD,Movies,Hindi,FTA
+383,Shemaroo Josh,SD,Movies,Hindi,FTA
+385,Goldmines Movies,SD,Movies,Hindi,FTA
+386,Goldmines Bollywood,SD,Movies,Hindi,FTA
+388,Sony Max 1,SD,Movies,Hindi,Pay
+389,Big Magic,SD,Movies,Hindi,Pay
+402,Star Movies HD,HD,Movies,English,Pay
+403,Star Movies,SD,Movies,English,Pay
+406,Sony Pix HD,HD,Movies,English,Pay
+407,Sony Pix,SD,Movies,English,Pay
+418,Star Movies Select HD,HD,Movies,English,Pay
+419,Star Movies Select,SD,Movies,English,Pay
+420,Movies Now HD,HD,Movies,English,Pay
+421,Movies Now,SD,Movies,English,Pay
+423,MN+ HD,HD,Movies,English,Pay
+425,MNX HD,HD,Movies,English,Pay
+426,MNX,SD,Movies,English,Pay
+429,Romedy Now,SD,Movies,English,Pay
+452,DD Sports HD,HD,Sports,Hindi,FTA
+453,DD Sports,SD,Sports,Hindi,FTA
+454,Star Sports 1 HD,HD,Sports,English,Pay
+455,Star Sports 1,SD,Sports,English,Pay
+456,Star Sports 2 HD,HD,Sports,English,Pay
+457,Star Sports 2,SD,Sports,English,Pay
+458,Star Sports 3,SD,Sports,Hindi,Pay
+459,Star Sports 1 Hindi HD,HD,Sports,Hindi,Pay
+460,Star Sports 1 Hindi,SD,Sports,Hindi,Pay
+461,Star Sports 2 Hindi HD,HD,Sports,Hindi,Pay
+462,Star Sports 2 Hindi,SD,Sports,Hindi,Pay
+464,Star Sports Select 1,SD,Sports,English,Pay
+465,Star Sports Select 1 HD,HD,Sports,English,Pay
+470,Sony Sports Ten 1 HD,HD,Sports,English,Pay
+471,Sony Sports Ten 1,SD,Sports,English,Pay
+473,Sony Sports Ten 2 HD,HD,Sports,English,Pay
+474,Sony Sports Ten 2,SD,Sports,English,Pay
+475,Sony Sports Ten 3 Hindi HD,HD,Sports,Hindi,Pay
+476,Sony Sports Ten 3 Hindi,SD,Sports,Hindi,Pay
+483,Sony Sports Ten 5 HD,HD,Sports,English,Pay
+484,Sony Sports Ten 5,SD,Sports,English,Pay
+487,Star Sports Select 2 HD,HD,Sports,English,Pay
+488,Star Sports Select 2,SD,Sports,English,Pay
+489,Eurosport HD,HD,Sports,English,Pay
+490,Eurosport,SD,Sports,English,Pay
+491,Star Sports Khel,SD,Sports,Hindi,Pay
+492,Unite8 Sports 2 HD,HD,Sports,English,Pay
+493,Unite8 Sports 2,SD,Sports,English,Pay
+494,Unite8 Sports 1 HD,HD,Sports,Hindi,Pay
+495,Unite8 Sports 1,SD,Sports,Hindi,Pay
+501,DD News HD,HD,News,Hindi,FTA
+502,DD News,SD,News,Hindi,FTA
+504,ABP News,SD,News,Hindi,FTA
+506,NDTV India,SD,News,Hindi,FTA
+508,Aaj Tak HD,HD,News,Hindi,Pay
+509,Aaj Tak,SD,News,Hindi,FTA
+510,Zee News HD,HD,News,Hindi,Pay
+511,Zee News,SD,News,Hindi,FTA
+514,India TV,SD,News,Hindi,FTA
+516,News 24,SD,News,Hindi,FTA
+519,News18 India,SD,News,Hindi,FTA
+520,Zee Bharat,SD,News,Hindi,Pay
+521,R Bharat,SD,News,Hindi,FTA
+522,India News,SD,News,Hindi,Pay
+523,News Nation,SD,News,Hindi,FTA
+524,TV9 Bharatvarsh,SD,News,Hindi,FTA
+525,Good News Today,SD,News,Hindi,FTA
+527,Total TV,SD,News,Hindi,FTA
+528,Times Now Navbharat HD,HD,News,Hindi,Pay
+529,Times Now Navbharat,SD,News,Hindi,FTA
+531,Bharat 24,SD,News,Hindi,FTA
+532,India TV Speed News HD,HD,News,Hindi,Pay
+534,Sudarshan News,SD,News,Hindi,FTA
+535,Bharat Express,SD,News,Hindi,FTA
+536,India Daily 24x7,SD,News,Hindi,FTA
+539,Live Times,SD,News,Hindi,FTA
+541,TNP News,SD,News,Hindi,FTA
+542,APN News,SD,News,Hindi,FTA
+551,India Voice,SD,News,Hindi,FTA
+553,News 1 India,SD,News,Hindi,FTA
+557,Hindi Khabar,SD,News,Hindi,FTA
+559,Bharat Samachar,SD,News,Hindi,FTA
+563,Khabrain Abhi Tak,SD,News,Hindi,FTA
+567,Network 10,SD,News,Hindi,FTA
+568,Jantantra,SD,News,Hindi,FTA
+573,Swadesh News,SD,News,Hindi,FTA
+574,Bharat Update,SD,News,Hindi,FTA
+575,News TV India,SD,News,Hindi,FTA
+590,Zee Business,SD,News,Hindi,Pay
+592,CNBC Awaaz,SD,News,Hindi,Pay
+594,ET Now Swadesh,SD,News,Hindi,Pay
+596,Sansad TV 1 HD,HD,News,Hindi,FTA
+597,Sansad TV 2 HD,HD,News,Hindi,FTA
+598,Sansad TV 1,SD,News,Hindi,FTA
+599,Sansad TV 2,SD,News,Hindi,FTA
+601,NDTV 24x7,SD,News,English,Pay
+603,Times Now World HD,HD,News,English,Pay
+604,Times Now,SD,News,English,Pay
+606,India Today,SD,News,English,Pay
+608,CNN News18,SD,News,English,Pay
+610,NewsX,SD,News,English,Pay
+612,Mirror Now,SD,News,English,Pay
+613,WION,SD,News,English,Pay
+616,Republic TV,SD,News,English,FTA
+620,NewsX World,SD,News,English,Pay
+621,DD India HD,HD,News,English,FTA
+622,DD India,SD,News,English,FTA
+623,NDTV Profit Prime,SD,News,English,Pay
+625,CNBC TV18 Prime HD,HD,News,English,Pay
+626,CNBC TV18,SD,News,English,Pay
+627,ET Now,SD,News,English,Pay
+628,Bloomberg Television,HD,News,English,Pay
+631,CNN Intl,SD,News,English,Pay
+633,BBC News,SD,News,English,Pay
+637,Al Jazeera,SD,News,English,FTA
+638,Channel News Asia,SD,News,English,FTA
+639,France 24,SD,News,English,FTA
+640,TV5 Monde Asie,SD,News,English,FTA
+641,DW,SD,News,English,FTA
+642,ABC Australia,SD,News,English,FTA
+643,Russia Today,SD,News,English,FTA
+644,NHK World Japan,SD,News,English,FTA
+652,Hungama,SD,Kids,Hindi,Pay
+655,Super Hungama,SD,Kids,Multilingual,Pay
+657,Disney Channel HD,HD,Kids,Multilingual,Pay
+658,Disney,SD,Kids,Multilingual,Pay
+662,Nick HD+,HD,Kids,Hindi,Pay
+663,Nick,SD,Kids,Hindi,Pay
+666,Cartoon Network HD+,HD,Kids,Multilingual,Pay
+667,Cartoon Network,SD,Kids,Multilingual,Pay
+670,Pogo,SD,Kids,Multilingual,Pay
+672,Discovery Kids,SD,Kids,Hindi,Pay
+674,Sonic,SD,Kids,Hindi,Pay
+676,Sony Yay,SD,Kids,English,Pay
+678,EPIC Kids,SD,Kids,Hindi,Pay
+679,ETV Bal Bharat HD,HD,Kids,Multilingual,Pay
+680,ETV Bal Bharat,SD,Kids,Telugu,Pay
+685,Nick Jr,SD,Kids,Hindi,Pay
+686,Disney Junior,SD,Kids,Multilingual,Pay
+687,CBeeBies,SD,Kids,English,Pay
+692,Kushi TV,SD,Kids,Telugu,Pay
+693,Chutti TV,SD,Kids,Tamil,Pay
+694,Chintu TV,SD,Kids,Kannada,Pay
+695,Kochu TV,SD,Kids,Malayalam,Pay
+696,Unique TV,SD,Kids,Hindi,FTA
+708,National Geographic HD,HD,Knowledge & Lifestyle,English,Pay
+709,National Geographic,SD,Knowledge & Lifestyle,Hindi,Pay
+711,Nat Geo Wild HD,HD,Knowledge & Lifestyle,English,Pay
+712,Nat Geo Wild,SD,Knowledge & Lifestyle,English,Pay
+713,Discovery HD World,HD,Knowledge & Lifestyle,Hindi,Pay
+714,Discovery Channel,SD,Knowledge & Lifestyle,Hindi,Pay
+716,Animal Planet HD,HD,Knowledge & Lifestyle,Hindi,Pay
+717,Animal Planet,SD,Knowledge & Lifestyle,Hindi,Pay
+719,Discovery Science,SD,Knowledge & Lifestyle,Hindi,Pay
+720,History TV18 HD,HD,Knowledge & Lifestyle,Hindi,Pay
+721,History TV18,SD,Knowledge & Lifestyle,Hindi,Pay
+724,Sony BBC Earth HD,HD,Knowledge & Lifestyle,Hindi,Pay
+725,Sony BBC Earth,SD,Knowledge & Lifestyle,Hindi,Pay
+735,Epic,SD,Knowledge & Lifestyle,Hindi,Pay
+755,DD Gyan Darshan,SD,Knowledge & Lifestyle,Hindi,FTA
+759,TLC HD,HD,Knowledge & Lifestyle,Hindi,Pay
+760,TLC,SD,Knowledge & Lifestyle,Hindi,Pay
+762,Good Times,SD,Knowledge & Lifestyle,Hindi,Pay
+764,Discovery Turbo,SD,Knowledge & Lifestyle,Hindi,Pay
+765,TravelXP HD,HD,Knowledge & Lifestyle,Multilingual,Pay
+766,Travelxp,SD,Knowledge & Lifestyle,Multilingual,Pay
+768,Food Food,SD,Knowledge & Lifestyle,English,FTA
+769,Zee Zest HD,HD,Knowledge & Lifestyle,Hindi,Pay
+770,Zee Zest,SD,Knowledge & Lifestyle,Hindi,Pay
+771,Foodxp,SD,Knowledge & Lifestyle,Hindi,Pay
+772,Fashion TV,SD,Knowledge & Lifestyle,English,FTA
+806,MTV HD,HD,Music,Hindi,Pay
+807,MTV,SD,Music,Hindi,Pay
+809,9XM,SD,Music,Hindi,FTA
+811,Zoom,SD,Music,Hindi,Pay
+822,B4U Music,SD,Music,Hindi,FTA
+826,Zing,SD,Music,Hindi,Pay
+835,EPIC Music,SD,Music,Hindi,FTA
+857,Raj Pariwar,SD,TV Shows,Hindi,Pay
+1055,Aastha,SD,Spiritual,Hindi,FTA
+1057,Sanskar,SD,Spiritual,Hindi,FTA
+1059,Paras Gold One,SD,Spiritual,Hindi,FTA
+1061,MH One Shraddha,SD,Spiritual,Hindi,FTA
+1063,Sadhna TV,SD,Spiritual,Hindi,FTA
+1064,Sharnam TV,SD,Spiritual,Hindi,FTA
+1065,Peace of Mind,SD,Spiritual,Hindi,FTA
+1066,Jinvani Channel,SD,TV Shows,Hindi,FTA
+1067,Dharm Sandesh,SD,Spiritual,Hindi,FTA
+1068,Ishwar TV,SD,Spiritual,Hindi,FTA
+1073,Satsang TV,SD,Spiritual,Hindi,FTA
+1074,Shubh TV,SD,Spiritual,Hindi,FTA
+1083,Divya,SD,Spiritual,Hindi,FTA
+1084,Awakening,SD,Spiritual,Hindi,FTA
+1085,Santwani,SD,Spiritual,Hindi,FTA
+1086,Aadinath TV,SD,Spiritual,Hindi,FTA
+1089,Hare Krsna,SD,Spiritual,Hindi,FTA
+1113,Zee Biskope,SD,Movies,Hindi,FTA
+1114,EPIC Bhojpuri,SD,Movies,Hindi,FTA
+1118,Oscar Movies Bhojpuri,SD,Movies,Hindi,FTA
+1119,Bhojpuri Cinema,SD,Movies,Hindi,FTA
+1120,B4U Bhojpuri,SD,Movies,Hindi,FTA
+1122,Pasand,SD,Movies,Hindi,FTA
+1125,News18 Uttar Pradesh Uttarakhand,SD,News,Hindi,Pay
+1126,Zee Uttar Pradesh Uttarakhand,SD,News,Hindi,Pay
+1129,News18 Bihar Jharkhand,SD,News,Hindi,Pay
+1130,Zee Bihar Jharkhand,SD,News,Hindi,Pay
+1136,India News UP UK,SD,News,Hindi,FTA
+1137,News State UP Uttarakhand,SD,News,Hindi,FTA
+1138,Sadhna Plus News,SD,News,Hindi,FTA
+1139,Kashish News,SD,News,Hindi,FTA
+1140,HNN News,SD,News,Hindi,FTA
+1143,India Superfast TV,SD,News,Hindi,FTA
+1144,DD Uttarakhand,SD,TV Shows,Hindi,FTA
+1145,DD Jharkhand,SD,TV Shows,Hindi,FTA
+1146,DD Bharati,SD,News,Hindi,FTA
+1147,DD Uttar Pradesh,SD,News,Hindi,FTA
+1148,DD Bihar,SD,News,Hindi,FTA
+1149,News18 Madhya Pradesh Chhattisgarh,SD,News,Hindi,Pay
+1150,Zee Madhya Pradesh Chattisgarh,SD,News,Hindi,Pay
+1153,IBC 24,SD,News,Hindi,FTA
+1154,Bansal News,SD,News,Hindi,FTA
+1155,INH 24X7,SD,News,Hindi,FTA
+1156,India News MP CG,SD,News,Hindi,FTA
+1157,News State MP CG,SD,News,Hindi,FTA
+1158,Swaraj Express SMBC,SD,News,Hindi,FTA
+1159,Sadhna News MP CG,SD,News,Hindi,FTA
+1160,News 24 Madhyapradesh Chattisgarh,SD,News,Hindi,FTA
+1161,Anaadi TV,SD,News,Hindi,FTA
+1163,TV27 News,SD,News,Hindi,FTA
+1165,Asian News,SD,News,Hindi,FTA
+1167,NDTV MPCG,SD,News,Hindi,FTA
+1168,Vistaar News,SD,News,Hindi,FTA
+1170,BS TV,SD,News,Hindi,FTA
+1171,Sadhna Prime News,SD,News,Hindi,FTA
+1172,Public First,SD,News,Hindi,FTA
+1174,DD Chhattisgarh,SD,TV Shows,Hindi,FTA
+1175,DD Madhya Pradesh,SD,News,Hindi,FTA
+1176,News18 Rajasthan,SD,News,Hindi,Pay
+1177,Zee Rajasthan News,SD,News,Hindi,Pay
+1182,First India Rajasthan,SD,News,Hindi,FTA
+1183,India News Rajasthan,SD,News,Hindi,FTA
+1185,Jan TV,SD,News,Hindi,FTA
+1186,NDTV Rajasthan,SD,News,Hindi,FTA
+1189,Gangaur TV,SD,TV Shows,Hindi,FTA
+1190,DD Rajasthan,SD,News,Hindi,FTA
+1936,News18 Delhi NCR Jammu Kashmir,SD,News,Others,Pay
+1192,Salaam TV,SD,TV Shows,Others,Pay
+1193,Channel Win,SD,News,Others,FTA
+1194,Gulistan News,SD,News,Others,FTA
+1199,DD Urdu,SD,News,Others,FTA
+1201,Colors Marathi HD,HD,TV Shows,Marathi,Pay
+1202,Colors Marathi,SD,TV Shows,Marathi,Pay
+1203,Zee Marathi HD,HD,TV Shows,Marathi,Pay
+1204,Zee Marathi,SD,TV Shows,Marathi,Pay
+1207,Star Pravah HD,HD,TV Shows,Marathi,Pay
+1208,Star Pravah,SD,TV Shows,Marathi,Pay
+1211,Zee Yuva,SD,TV Shows,Marathi,Pay
+1213,Sony Marathi,SD,TV Shows,Marathi,Pay
+1216,Sun Marathi HD,HD,TV Shows,Marathi,FTA
+1217,Sun Marathi,SD,TV Shows,Marathi,FTA
+1225,Zee Talkies HD,HD,Movies,Marathi,Pay
+1226,Zee Talkies,SD,Movies,Marathi,Pay
+1227,Pravah Pictures HD,HD,Movies,Marathi,Pay
+1228,Pravah Pictures,SD,Movies,Marathi,Pay
+1229,Fakt Marathi,SD,TV Shows,Marathi,FTA
+1230,Shemaroo MarathiBana,SD,Movies,Marathi,FTA
+1255,ABP Majha,SD,News,Marathi,FTA
+1257,News18 Marathi,SD,News,Marathi,Pay
+1259,Zee 24 Taas,SD,News,Marathi,Pay
+1261,Saam TV,SD,News,Marathi,FTA
+1262,Jai Maharashtra,SD,News,Marathi,FTA
+1263,TV9 Marathi,SD,News,Marathi,FTA
+1265,Lokshahi Marathi,SD,News,Marathi,FTA
+1267,Pudhari News,SD,News,Marathi,FTA
+1268,NDTV Marathi,SD,News,Marathi,FTA
+1274,DD Sahyadri,SD,TV Shows,Marathi,FTA
+1277,Sangeet Marathi,SD,Music,Marathi,FTA
+1302,Colors Bangla HD,HD,TV Shows,Bengali,Pay
+1303,Colors Bangla,SD,TV Shows,Bengali,Pay
+1306,Zee Bangla HD,HD,TV Shows,Bengali,Pay
+1307,Zee Bangla,SD,TV Shows,Bengali,Pay
+1309,Star Jalsha HD,HD,TV Shows,Bengali,Pay
+1310,Star Jalsha,SD,TV Shows,Bengali,Pay
+1312,Sony Aath,SD,Movies,Bengali,Pay
+1316,Sun Bangla HD,HD,TV Shows,Bengali,FTA
+1317,Sun Bangla,SD,TV Shows,Bengali,FTA
+1320,Aakaash Aath,SD,TV Shows,Bengali,FTA
+1321,Ruposhi Bangla,SD,TV Shows,Bengali,FTA
+1322,Enterr10 Bangla,SD,TV Shows,Bengali,FTA
+1326,Jalsha Movies HD,HD,Movies,Bengali,Pay
+1327,Jalsha Movies,SD,Movies,Bengali,Pay
+1329,Zee Bangla Sonar,SD,Movies,Bengali,Pay
+1331,Colors Bangla Cinema,SD,Movies,Bengali,Pay
+1341,Khushboo Bangla,SD,Movies,Bengali,FTA
+1355,Rongeen TV,SD,News,Bengali,FTA
+1360,ABP Ananda,SD,News,Bengali,FTA
+1362,Zee 24 Ghanta,SD,News,Bengali,Pay
+1363,Kolkata TV,SD,News,Bengali,FTA
+1365,News18 Bangla,SD,News,Bengali,Pay
+1366,TV9 Bangla,SD,News,Bengali,FTA
+1367,Republic Bangla,SD,News,Bengali,FTA
+1368,News Time Bangla,SD,News,Bengali,FTA
+1369,CTVN AKD Plus,SD,News,Bengali,FTA
+1370,Calcutta News,SD,News,Bengali,FTA
+1373,News Live Bangla,SD,Movies,Others,FTA
+1379,DD Bangla,SD,TV Shows,Bengali,FTA
+1380,Sangeet Bangla,SD,Music,Bengali,FTA
+1403,Zee Telugu HD,HD,TV Shows,Telugu,Pay
+1404,Zee Telugu,SD,TV Shows,Telugu,Pay
+1405,Sun Gemini HD,HD,TV Shows,Telugu,Pay
+1406,Sun Gemini,SD,TV Shows,Telugu,Pay
+1408,Star Maa HD,HD,TV Shows,Telugu,Pay
+1409,Star Maa,SD,TV Shows,Telugu,Pay
+1411,ETV HD,HD,TV Shows,Telugu,Pay
+1412,ETV Telugu,SD,TV Shows,Telugu,Pay
+1415,Sun Gemini Life,SD,Knowledge & Lifestyle,Telugu,Pay
+1416,ETV Plus HD,HD,TV Shows,Telugu,Pay
+1417,ETV Plus,SD,TV Shows,Telugu,Pay
+1422,Vissa TV,SD,TV Shows,Telugu,FTA
+1425,Vanitha,SD,TV Shows,Telugu,FTA
+1430,Sun Gemini Movies HD,HD,Movies,Telugu,Pay
+1431,Sun Gemini Movies,SD,Movies,Telugu,Pay
+1432,Star Maa Movies HD,HD,Movies,Telugu,Pay
+1433,Star Maa Movies,SD,Movies,Telugu,Pay
+1435,Star Maa Gold,SD,Movies,Telugu,Pay
+1437,Zee Cinemalu HD,HD,Movies,Telugu,Pay
+1438,Zee Cinemalu,SD,Movies,Telugu,Pay
+1439,ETV Cinema HD,HD,Movies,Telugu,Pay
+1440,ETV Cinema,SD,Movies,Telugu,Pay
+1442,Sun Gemini Comedy,SD,TV Shows,Telugu,Pay
+1445,Star Sports 1 Telugu HD,HD,Sports,Telugu,Pay
+1446,Star Sports 1 Telugu,SD,Sports,Telugu,Pay
+1447,Star Sports 2 Telugu HD,HD,Sports,Telugu,Pay
+1448,Star Sports 2 Telugu,SD,Sports,Telugu,Pay
+1450,Sony Sports Ten 4 Telugu,SD,Sports,Telugu,Pay
+1451,ETV Life,SD,Knowledge & Lifestyle,Telugu,Pay
+1453,ETV Abhiruchi,SD,Knowledge & Lifestyle,Telugu,Pay
+1456,Sakshi TV,SD,News,Telugu,FTA
+1457,ETV Andhra Pradesh,SD,News,Telugu,Pay
+1458,TV5 News,SD,News,Telugu,FTA
+1459,TV9 Telugu,SD,News,Telugu,FTA
+1460,NTV Telugu,SD,News,Telugu,FTA
+1461,ABN Andhra Jyothy,SD,News,Telugu,FTA
+1462,T News,SD,News,Telugu,FTA
+1463,V6 Telugu,SD,News,Telugu,FTA
+1464,ETV Telangana,SD,News,Telugu,Pay
+1465,HM TV,SD,News,Telugu,FTA
+1466,Raj News Telugu,SD,News,Telugu,FTA
+1467,10 TV,SD,News,Telugu,FTA
+1470,4TV News,SD,News,Telugu,FTA
+1471,Prime9 Plus,SD,News,Telugu,FTA
+1475,BRK News,SD,News,Telugu,FTA
+1477,Zee Telugu News,SD,News,Telugu,Pay
+1481,DD Saptagiri,SD,TV Shows,Telugu,FTA
+1482,DD Yadagiri,SD,TV Shows,Telugu,FTA
+1483,Sun Gemini Music HD,HD,Music,Telugu,Pay
+1484,Sun Gemini Music,SD,Music,Telugu,Pay
+1486,Star Maa Music,SD,Music,Telugu,Pay
+1487,Raj Musix Telugu,SD,Music,Telugu,FTA
+1490,Bhakti TV,SD,Spiritual,Telugu,FTA
+1491,Shubhavaarta TV,SD,TV Shows,Telugu,FTA
+1492,Aradana TV,SD,Spiritual,Telugu,FTA
+1493,Divyavani TV,SD,TV Shows,Telugu,FTA
+1494,Hindu Dharmam,SD,Spiritual,Telugu,FTA
+1495,Calvary TV,SD,Spiritual,Multilingual,FTA
+1496,Nireekshana TV,SD,Spiritual,Telugu,FTA
+1499,SVBC,SD,Spiritual,Telugu,FTA
+1503,Sun TV HD,HD,TV Shows,Tamil,Pay
+1504,Sun TV,SD,TV Shows,Tamil,Pay
+1506,Sun Life,SD,Knowledge & Lifestyle,Tamil,Pay
+1507,Star Vijay HD,HD,TV Shows,Tamil,Pay
+1508,Star Vijay,SD,TV Shows,Tamil,Pay
+1510,Zee Tamil HD,HD,TV Shows,Tamil,Pay
+1511,Zee Tamil,SD,TV Shows,Tamil,Pay
+1512,Vijay Super HD,HD,TV Shows,Tamil,Pay
+1513,Vijay Super,SD,TV Shows,Tamil,Pay
+1514,Colors Tamil HD,HD,TV Shows,Tamil,Pay
+1515,Colors Tamil,SD,TV Shows,Tamil,Pay
+1517,Jaya TV HD,HD,TV Shows,Tamil,Pay
+1518,Kalaignar TV,SD,TV Shows,Tamil,Pay
+1520,Raj TV,SD,TV Shows,Tamil,Pay
+1521,D Tamil,SD,Knowledge & Lifestyle,Tamil,Pay
+1522,Raj Digital Plus,SD,TV Shows,Tamil,Pay
+1523,Mega TV,SD,TV Shows,Tamil,Pay
+1524,Mega 24,SD,TV Shows,Tamil,Pay
+1530,Vasanth TV,SD,TV Shows,Tamil,FTA
+1531,Sirippoli,SD,TV Shows,Tamil,Pay
+1532,Polimer TV,SD,TV Shows,Tamil,FTA
+1533,Makkal TV,SD,TV Shows,Tamil,FTA
+1534,Peppers TV,SD,TV Shows,Tamil,FTA
+1536,Vendhar TV,SD,TV Shows,Tamil,FTA
+1540,KTV HD,HD,Movies,Tamil,Pay
+1541,KTV,SD,Movies,Tamil,Pay
+1542,Chithiram,SD,TV Shows,Tamil,Pay
+1543,Adithya TV,SD,Movies,Tamil,Pay
+1544,J Movies,SD,Movies,Tamil,Pay
+1545,Zee Thirai HD,HD,Movies,Tamil,Pay
+1546,Zee Thirai,SD,Movies,Tamil,Pay
+1547,Star Sports 1 Tamil HD,HD,Sports,Tamil,Pay
+1548,Star Sports 1 Tamil,SD,Sports,Tamil,Pay
+1551,Sony Sports Ten 4 Tamil,SD,Sports,Tamil,Pay
+1552,Star Sports 2 Tamil HD,HD,Sports,Tamil,Pay
+1553,Star Sports 2 Tamil,SD,Sports,Tamil,Pay
+1555,TravelXP Tamil,SD,Knowledge & Lifestyle,Tamil,Pay
+1556,Puthiya Thalaimurai,SD,News,Tamil,FTA
+1558,Jaya Plus,SD,TV Shows,Tamil,Pay
+1559,Sun News,SD,News,Tamil,Pay
+1561,Polimer News,SD,News,Tamil,FTA
+1562,News18 Tamil Nadu,SD,News,Tamil,Pay
+1563,Seithigal TV,SD,News,Tamil,Pay
+1564,Raj News Tamil,SD,News,Tamil,Pay
+1565,Sathiyam TV,SD,News,Tamil,FTA
+1566,Malaimurasu Seithigal,SD,News,Tamil,FTA
+1568,News J,SD,News,Tamil,FTA
+1569,News Tamil 24x7,SD,News,Tamil,FTA
+1570,Tamil Janam,SD,News,Tamil,FTA
+1578,DD Tamil,SD,TV Shows,Tamil,FTA
+1579,Sun Music HD,HD,Music,Tamil,Pay
+1580,Sun Music,SD,Music,Tamil,Pay
+1581,Jaya Max,SD,Music,Tamil,Pay
+1582,Raj Musix,SD,Music,Tamil,Pay
+1583,Vijay Takkar,SD,Music,Tamil,Pay
+1584,Isaiaruvi,SD,Music,Tamil,Pay
+1585,Murasu TV,SD,Music,Tamil,Pay
+1586,Mega Musiq,SD,Music,Tamil,Pay
+1587,Jothi TV,SD,Spiritual,Tamil,Pay
+1588,Raj Nagaichuvai,SD,TV Shows,Tamil,Pay
+1590,Madha TV,SD,Spiritual,Tamil,FTA
+1591,Angel TV,SD,Spiritual,Tamil,FTA
+1592,Nambikkai TV,SD,Spiritual,Tamil,FTA
+1599,SVBC 2,SD,Spiritual,Tamil,FTA
+1603,Sun Udaya HD,HD,TV Shows,Kannada,Pay
+1604,Sun Udaya,SD,TV Shows,Kannada,Pay
+1605,Colors Kannada HD,HD,TV Shows,Kannada,Pay
+1606,Colors Kannada,SD,TV Shows,Kannada,Pay
+1609,Star Suvarna HD,HD,TV Shows,Kannada,Pay
+1610,Star Suvarna,SD,TV Shows,Kannada,Pay
+1611,Zee Kannada HD,HD,TV Shows,Kannada,Pay
+1612,Zee Kannada,SD,TV Shows,Kannada,Pay
+1615,Colors Super,SD,TV Shows,Kannada,Pay
+1618,Sirikannada All Time,SD,TV Shows,Kannada,FTA
+1626,Sun Udaya Movies,SD,Movies,Kannada,Pay
+1628,Sun Udaya Comedy,SD,TV Shows,Kannada,Pay
+1630,Star Suvarna Plus,SD,Movies,Kannada,Pay
+1632,Colors Kannada Cinema,SD,Movies,Kannada,Pay
+1633,Zee Power HD,HD,Movies,Kannada,Pay
+1634,Zee Power,SD,Movies,Kannada,Pay
+1639,Public Movies,SD,Movies,Kannada,FTA
+1645,Star Sports 1 Kannada,SD,Sports,Kannada,Pay
+1647,Star Sports 2 Kannada,SD,Sports,Kannada,Pay
+1649,Sony Sports Ten 4 Kannada,SD,Sports,Kannada,Pay
+1653,TV9 Kannada,SD,News,Kannada,FTA
+1654,News18 Kannada,SD,News,Kannada,Pay
+1655,Public TV,SD,News,Kannada,FTA
+1656,Asianet Suvarna News,SD,News,Kannada,FTA
+1657,TV5 Kannada,SD,News,Kannada,FTA
+1658,Raj News Kannada,SD,News,Kannada,FTA
+1659,R Kannada,SD,News,Kannada,FTA
+1660,Power TV,SD,News,Kannada,FTA
+1661,News 1st Kannada,SD,News,Kannada,FTA
+1664,Zee Kannada News,SD,News,Kannada,Pay
+1665,Guarantee News,SD,News,Kannada,FTA
+1666,Freedom TV,SD,News,Kannada,FTA
+1672,DD Chandana,SD,News,Kannada,FTA
+1673,Sun Udaya Music,SD,Music,Kannada,Pay
+1674,Raj Musix Kannada,SD,Music,Kannada,FTA
+1677,Public Music,SD,Music,Kannada,FTA
+1685,Sri Sankara TV,SD,Spiritual,Kannada,FTA
+1686,Ayush TV,SD,Knowledge & Lifestyle,Kannada,FTA
+1698,SVBC 3,SD,Spiritual,Kannada,FTA
+1702,Colors Gujarati,SD,TV Shows,Gujarati,Pay
+1711,Colors Gujarati Cinema,SD,Movies,Gujarati,Pay
+1720,TV9 Gujarati,SD,News,Gujarati,FTA
+1721,Gujarat Samachar TV,SD,News,Gujarati,FTA
+1722,Sandesh News,SD,News,Gujarati,FTA
+1724,News18 Gujarati,SD,News,Gujarati,Pay
+1726,CNBC Bajaar,SD,News,Gujarati,Pay
+1728,ABP Asmita,SD,News,Gujarati,FTA
+1729,VTV News,SD,News,Gujarati,FTA
+1731,Zee 24 Kalak,SD,News,Hindi,FTA
+1732,India News Gujarat,SD,News,Gujarati,FTA
+1735,Gujarat First,SD,News,Hindi,FTA
+1737,News Capital,SD,News,Hindi,FTA
+1739,DD Girnar,SD,TV Shows,Gujarati,FTA
+1754,Tarang TV,SD,TV Shows,Odia,Pay
+1756,Zee Sarthak,SD,TV Shows,Odia,Pay
+1757,Sidharth TV,SD,TV Shows,Odia,Pay
+1759,Star Kiran,SD,TV Shows,Odia,Pay
+1763,Alankar,SD,Movies,Odia,Pay
+1766,Sidharth Gold,SD,Movies,Odia,Pay
+1771,OTV,SD,News,Odia,FTA
+1774,Kanak News,SD,News,Odia,FTA
+1776,News18 Odia,SD,News,Odia,Pay
+1777,Kalinga TV,SD,News,Odia,FTA
+1778,News 7,SD,News,Tamil,FTA
+1779,Nandighosha TV,SD,News,Odia,FTA
+1780,Argus News,SD,News,Odia,FTA
+1781,F Plus,SD,News,Odia,FTA
+1785,DD Odia,SD,TV Shows,Odia,FTA
+1786,Tarang Music,SD,Music,Odia,Pay
+1795,Prarthana Life,SD,Spiritual,Odia,Pay
+1796,Sidharth Utsav,SD,Spiritual,Odia,Pay
+1799,Jay Jagannath,SD,Spiritual,Odia,Pay
+1802,Sun Surya HD,HD,TV Shows,Malayalam,Pay
+1803,Sun Surya,SD,TV Shows,Malayalam,Pay
+1806,Asianet HD,HD,TV Shows,Malayalam,Pay
+1807,Asianet,SD,TV Shows,Malayalam,Pay
+1809,Asianet Plus,SD,TV Shows,Malayalam,Pay
+1811,Zee Keralam HD,HD,TV Shows,Malayalam,Pay
+1812,Zee Keralam,SD,TV Shows,Malayalam,Pay
+1814,Flowers,SD,TV Shows,Malayalam,Pay
+1818,Mazhavil Manorama HD,HD,TV Shows,Malayalam,FTA
+1819,Mazhavil Manorama,SD,TV Shows,Malayalam,FTA
+1820,Kairali TV,SD,TV Shows,Malayalam,FTA
+1822,We TV,SD,TV Shows,Malayalam,FTA
+1823,Amrita TV,SD,TV Shows,Malayalam,FTA
+1826,Sun Surya Movies,SD,Movies,Malayalam,Pay
+1827,Asianet Movies HD,HD,Movies,Malayalam,Pay
+1828,Asianet Movies,SD,Movies,Malayalam,Pay
+1830,Sun Surya Comedy,SD,TV Shows,Malayalam,Pay
+1838,Safari TV,SD,Knowledge & Lifestyle,Malayalam,FTA
+1841,Asianet News,SD,News,Malayalam,FTA
+1842,News18 Kerala,SD,News,Malayalam,Pay
+1843,Manorama News,SD,News,Malayalam,FTA
+1844,Mathrubhumi News,SD,News,Malayalam,FTA
+1846,Kairali News,SD,News,Malayalam,FTA
+1847,Jaihind TV,SD,TV Shows,Malayalam,FTA
+1848,Jeevan TV,SD,News,Malayalam,FTA
+1849,Media One,SD,News,Malayalam,FTA
+1850,Janam TV,SD,News,Malayalam,FTA
+1851,Kaumudy TV,SD,News,Malayalam,FTA
+1853,Raj News Malayalam,SD,News,Malayalam,FTA
+1854,Twenty four,SD,News,Malayalam,FTA
+1855,Reporter TV,SD,News,Malayalam,FTA
+1856,Shekinah,SD,News,Malayalam,FTA
+1857,News Malayalam 24x7,SD,News,Malayalam,FTA
+1874,DD Malayalam,SD,TV Shows,Malayalam,FTA
+1875,Sun Surya Music,SD,Music,Malayalam,Pay
+1877,Raj Musix Malayalam,SD,Music,Malayalam,FTA
+1885,Goodness,SD,Spiritual,Malayalam,FTA
+1886,God TV,SD,Spiritual,Malayalam,FTA
+1887,SHALOM TV,SD,Spiritual,Malayalam,FTA
+1888,Harvest TV 24x7,SD,News,Malayalam,FTA
+1899,Powervision,SD,Spiritual,Malayalam,FTA
+1903,Zee Punjabi,SD,TV Shows,Punjabi,Pay
+1904,GTC Punjabi,SD,News,Punjabi,FTA
+1906,PTC Punjabi,SD,TV Shows,Punjabi,FTA
+1907,MH One,SD,Music,Punjabi,FTA
+1911,Pitaara Movies,SD,Movies,Punjabi,FTA
+1912,PTC Punjabi Gold,SD,Movies,Punjabi,FTA
+1920,Zee Punjab Haryana Himachal Pradesh,SD,News,Punjabi,Pay
+1921,PTC News,SD,News,Punjabi,FTA
+1922,News18 Punjab Haryana,SD,News,Punjabi,Pay
+1923,India News Punjab,SD,News,Punjabi,FTA
+1924,India News Haryana,SD,News,Hindi,FTA
+1925,Janta TV,SD,News,Hindi,FTA
+1927,ANB News,SD,News,Punjabi,FTA
+1928,Living India News,SD,News,Punjabi,FTA
+1930,Khabar Fast,SD,News,Punjabi,FTA
+1931,Zee Delhi NCR Haryana,SD,News,Punjabi,Pay
+1933,Daily Post Punjab Haryana Himachal,SD,News,Hindi,FTA
+1934,News State Punjab Haryana Himachal,SD,News,Punjabi,FTA
+1935,GTC News,SD,News,Punjabi,FTA
+1938,DD Punjabi,SD,TV Shows,Punjabi,FTA
+1939,DD Himachal,SD,TV Shows,Hindi,FTA
+1940,DD Haryana,SD,TV Shows,Hindi,FTA
+1942,PTC Chak De,SD,Music,Punjabi,FTA
+1943,PTC Music,SD,Music,Punjabi,FTA
+1945,Chardikla Time TV,SD,News,Punjabi,FTA
+1946,PTC Simran,SD,News,Punjabi,FTA
+1951,Nepal 1,SD,TV Shows,Others,FTA
+1952,Rang,SD,TV Shows,Others,FTA
+1953,Rengoni TV,SD,TV Shows,Others,FTA
+1970,DY 365,SD,News,Others,FTA
+1971,News18 Assam North East,SD,News,Others,Pay
+1973,News Live,SD,News,Hindi,FTA
+1974,Protidin Time,SD,News,Others,FTA
+1975,Prag News,SD,News,Others,FTA
+1976,North East Live,SD,News,Others,FTA
+1977,NKTV Plus,SD,News,Others,FTA
+1978,Hornbill TV,SD,News,Multilingual,FTA
+1980,Asom Live 24,SD,News,Others,FTA
+1983,Assam Talks,SD,News,Assamese,FTA
+1985,DD Port Blair,SD,News,Hindi,FTA
+1986,DD Arunprabha,SD,TV Shows,Hindi,FTA
+1987,DD Manipur,SD,News,Others,FTA
+1988,DD North East,SD,TV Shows,Others,FTA
+1989,DD Kashir,SD,TV Shows,Others,FTA
+1990,Ramdhenu,SD,Music,Others,FTA
+1991,DD Meghalaya,SD,TV Shows,Others,FTA
+1992,DD Tripura,SD,TV Shows,Others,FTA
+1993,DD Mizoram,SD,News,Others,FTA
+1994,DD Nagaland,SD,TV Shows,Others,FTA
+1738,TV13 Gujarati,SD,News,Gujarati,FTA
+1187,Samachar Plus 24x7,SD,News,Hindi,FTA
+1141,News 360,SD,News,Hindi,FTA
+1092,Shree Disha Bhakti,SD,Spiritual,Hindi,FTA
+1142,Nation 27,SD,News,Hindi,FTA
+1937,Rozana Spokesman,SD,News,Punjabi,FTA
+1557,Thanthi TV,SD,News,Tamil,FTA
+552,News 11 Bharat,SD,News,Hindi,FTA
+1926,MH One News,SD,News,Hindi,FTA
+1932,STV Haryana,SD,News,Hindi,FTA
+1668,Sampoorna News,SD,News,Kannada,FTA
+1791,Sri Jagannath Dham,SD,Spiritual,Odia,Pay
