@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -50,6 +53,18 @@ jobs:
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             app/build/outputs/apk/release/app-release.apk
+
+      - name: Publish APK as GitHub Release (direct download link)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk NexusTV.apk
+          cp app/build/outputs/apk/debug/app-debug.apk NexusTV-debug.apk
+          TAG="build-${{ github.run_number }}"
+          gh release create "$TAG" NexusTV.apk NexusTV-debug.apk \
+            --title "NEXUS TV build ${{ github.run_number }}" \
+            --notes "Install NexusTV.apk. Built from ${{ github.sha }}." --latest
 
       - uses: actions/upload-artifact@v4
         if: always()
